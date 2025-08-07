@@ -40,3 +40,21 @@
 .read-the-docs {
   color: #888;
 }
+
+.canvas-container {
+  margin: 1rem auto;
+  border: 1px solid #ccc;
+  width: fit-content;
+}
+
+canvas#myCanvas {
+  display: block;
+  background-color: white;
+}
+
+.card {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
